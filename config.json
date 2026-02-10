@@ -1,0 +1,6 @@
+{
+  "scan_path": "/var/audiobooks",
+  "output_path": "./out",
+  "files_url_path": "/files",
+  "base_url": ""
+}
